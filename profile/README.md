@@ -1,8 +1,12 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/Babintech/.github/main/assets/logo-icon.jpg" alt="Babintech Logo" width="160"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Babintech/.github/main/assets/babintech-circuit-logo-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Babintech/.github/main/assets/babintech-circuit-logo.png" />
+    <img src="https://raw.githubusercontent.com/Babintech/.github/main/assets/babintech-circuit-logo.png" alt="Babintech" width="420" />
+  </picture>
 
-# Babintech
+<br />
 
 **Steady Algorithms, Innovative Analysis.**
 
