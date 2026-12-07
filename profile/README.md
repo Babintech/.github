@@ -29,9 +29,10 @@ We operate on two complementary tracks:
 | Repository | Stack | Scope |
 |---|---|---|
 | [**ai-geri-donusum-siniflandirma**](https://github.com/Babintech/ai-geri-donusum-siniflandirma) | `Python` `TensorFlow/Keras` `MobileNetV2` `Streamlit` | 6-class recyclable waste image classifier (~93% accuracy) with transfer learning, fine-tuning, and a local Streamlit inference UI. |
+| [**babintech-skillset**](https://github.com/Babintech/babintech-skillset) | `Markdown` `Bash` `Python` `CI` | Modular cross-agent engineering skills (`core`, `ai-ml`, `backend-data`, `systems-ops`) and base `AGENTS.md` templates for reproducible repos. |
 | [**.github**](https://github.com/Babintech/.github) | `Markdown` `GitHub Templates` | Shared organization standards, project lifecycle definitions, AI usage policy, and PR/Issue templates. |
 
-*Additional R&D prototypes (including adaptive learning systems and internal engineering skillsets) are developed privately and opened once verified.*
+*Additional R&D prototypes (including adaptive learning systems) are developed privately and opened once verified.*
 
 ---
 
