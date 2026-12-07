@@ -1,31 +1,25 @@
-# AI Kullanım Rehberi
+# AI Usage Policy
 
-LLM ve diğer AI araçlarının kullanımı serbesttir; ancak AI insan düşüncesinin,
-teknik sorumluluğun veya code review'un yerine geçmez.
+Using LLMs and AI coding tools is welcome at Babintech, but AI never replaces human engineering judgment, ownership, or code review.
 
-## Temel yaklaşım
+## Core Workflow
 
-Her çalışmada mümkün olduğunca şu sıra izlenir:
+Whenever practical, follow:
 
 **Think → Attempt → Ask → Verify → Explain**
 
-1. **Think:** Problemi, varsayımları ve başarı ölçütünü kendiniz netleştirin.
-2. **Attempt:** Uygun bir ilk yaklaşım deneyin.
-3. **Ask:** Gerekirse ekipten veya AI aracından hedefli yardım isteyin.
-4. **Verify:** Çıktıyı kod okuyarak, test ederek ve sonuçları ölçerek doğrulayın.
-5. **Explain:** Çözümü, sınırlamaları ve alınan kararları açıklayabilin.
+1. **Think:** Clarify the problem, assumptions, and success criteria yourself first.
+2. **Attempt:** Try a concrete first approach on your own.
+3. **Ask:** Use teammates or AI tools for targeted assistance where useful.
+4. **Verify:** Validate outputs by reading code, running tests, and measuring results.
+5. **Explain:** Be able to explain the design, trade-offs, and known limitations.
 
-## Kod için kurallar
+## Rules for Code
 
-- AI tarafından üretilen kodu anlamadan merge etmeyin.
-- AI çıktısını doğrudan doğru kabul etmeyin; güvenlik, doğruluk, performans ve
-  lisans açısından inceleyin.
-- Kodun uygun testlerini yazın veya mevcut testleri çalıştırın.
-- AI kullanımı teknik kararı ortadan kaldırmaz; son sorumluluk katkıyı yapan
-  kişidedir.
-- Pull request'te AI'ın önemli ölçüde kullanıldığı durumlarda bunun doğrulama
-  yöntemini kısaca açıklayın.
+- Never merge AI-generated code that you do not understand.
+- Do not assume AI output is correct; review for accuracy, security, performance, and licensing.
+- Write appropriate tests or run existing verification suites.
+- Final technical responsibility always rests with the human contributor.
+- When AI contributed substantially to a pull request, briefly state how the output was verified.
 
-Bazı öğrenme ve problem çözme aktiviteleri özellikle AI-free yapılabilir.
-Bu, ekip üyelerinin temel düşünme ve problem çözme becerilerini korumayı
-amaçlar.
+Certain learning or foundation exercises may intentionally be completed without AI assistance to keep core problem-solving skills sharp.

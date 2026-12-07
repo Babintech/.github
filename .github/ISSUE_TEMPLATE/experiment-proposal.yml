@@ -1,5 +1,5 @@
 name: Experiment proposal
-description: Kısa süreli bir teknoloji, yöntem veya hipotez deneyi önerin.
+description: Propose a time-boxed technology, method, or hypothesis experiment.
 title: "[Experiment] "
 labels:
   - experiment
@@ -7,18 +7,18 @@ body:
   - type: textarea
     id: hypothesis
     attributes:
-      label: Hipotez
-      description: Neyi test ediyoruz ve hangi sonucu bekliyoruz?
+      label: Hypothesis
+      description: What are we testing and what outcome do we expect?
     validations:
       required: true
   - type: textarea
     id: method
     attributes:
-      label: Yöntem ve başarı ölçütü
-      description: Deney nasıl çalıştırılacak ve sonuç nasıl ölçülecek?
+      label: Method & success metric
+      description: How will the experiment run and how will results be measured?
     validations:
       required: true
   - type: textarea
     id: limitations
     attributes:
-      label: Kapsam ve sınırlamalar
+      label: Scope & limitations

@@ -1,24 +1,20 @@
 # Definition of Done
 
-Bir işin tamamlanmış sayılması, yalnızca kodun çalışmasına bağlı değildir.
-Aşağıdaki liste proje seviyesine göre uygulanır; Foundation çalışmasından
-Product seviyesinde bir sistemin tüm gereksinimlerini beklemeyiz.
+Work is not "done" merely because code runs once. Apply the checklist below proportionally to the project level—we do not require Product-grade infrastructure for a Foundation exercise.
 
-## Ortak kontrol listesi
+## Core Checklist
 
-- [ ] Problem, amaç ve kapsam açıkça tanımlandı.
-- [ ] Çözümün nasıl çalıştığı açıklanabiliyor.
-- [ ] Uygun testler yazıldı veya mevcut testler çalıştırıldı.
-- [ ] Kurulum ve kullanım adımları güncellendi.
-- [ ] Bilinen sınırlamalar ve takip işleri yazıldı.
-- [ ] Değişiklik code review'dan geçti.
-- [ ] AI-assisted kod varsa katkıyı yapan kişi tarafından doğrulandı ve
-      açıklanabiliyor.
+- [ ] Problem, goal, and scope are clearly stated.
+- [ ] The implementation can be explained clearly by its author.
+- [ ] Appropriate tests are written or existing test suites pass.
+- [ ] Setup and usage documentation is up to date.
+- [ ] Known limitations and follow-up items are documented.
+- [ ] Changes have been reviewed.
+- [ ] Any AI-assisted code has been verified and understood by the contributor.
 
-## Project ve Product için ek beklentiler
+## Additional Expectations for Project & Product Levels
 
-- [ ] Reproducible environment tanımlandı.
-- [ ] Mimari ve önemli teknik kararlar dokümante edildi.
-- [ ] Deney sonuçları, metrikler ve gerekiyorsa error analysis eklendi.
-- [ ] Deployment, monitoring, security, cost ve scalability gereksinimleri
-      seviyeye uygun biçimde değerlendirildi.
+- [ ] Reproducible environment is defined (dependencies, versions, container or lockfile).
+- [ ] Architecture and key technical decisions are documented.
+- [ ] Evaluation metrics, experiment results, and error analysis (where applicable) are recorded.
+- [ ] Deployment, monitoring, security, cost, and scalability are evaluated appropriately for the stage.

@@ -1,134 +1,96 @@
 <div align="center">
 
-  <img src="/assets/logo-icon.jpg" alt="Babintech Logo" width="180"/>
+  <img src="https://raw.githubusercontent.com/Babintech/.github/main/assets/logo-icon.jpg" alt="Babintech Logo" width="160"/>
 
 # Babintech
 
-**Kararlı Algoritmalar, Yenilikçi Analiz.**
+**Steady Algorithms, Innovative Analysis.**
 
----
-
-[![Alan](https://img.shields.io/badge/Alan-AI%20Engineering-00599C?style=flat-square)](https://github.com)
-[![Çalışma](https://img.shields.io/badge/Çalışma-Machine%20Learning-green?style=flat-square)](https://github.com)
-[![Gelişim](https://img.shields.io/badge/Gelişim-Research%20%E2%86%92%20Engineering%20%E2%86%92%20Product-6f42c1?style=flat-square)](https://github.com)
+[![Focus](https://img.shields.io/badge/Focus-AI_%26_Systems_Engineering-285C70?style=flat-square)](https://github.com/orgs/Babintech/repositories)
+[![Lifecycle](https://img.shields.io/badge/Lifecycle-Foundation_%E2%86%92_Experiment_%E2%86%92_Project_%E2%86%92_Product-608B98?style=flat-square)](https://github.com/Babintech/.github/blob/main/docs/PROJECT_LEVELS.md)
+[![Standards](https://img.shields.io/badge/Standards-Contributing_%26_AI_Usage-353535?style=flat-square)](https://github.com/Babintech/.github/blob/main/CONTRIBUTING.md)
 
 </div>
 
 ---
 
-### Biz kimiz?
+### Who We Are
 
-**Babintech**, üç eşit kurucudan oluşan, gelişmekte olan bağımsız bir AI
-engineering ekibidir. Birlikte fikir üretir, AI/ML problemlerini araştırır,
-farklı teknolojileri öğrenir ve fikirlerimizi çalışan sistemlere dönüştürürüz.
-Başarılı çalışmalarımızı, uygun olduğunda profesyonel projelere veya ürünlere
-taşımayı hedefleriz.
+**Babintech** is an independent AI and systems engineering collective. We research machine learning problems, build reproducible Python/backend and automation systems, and maintain shared engineering standards across our work.
 
-Gelişim yönümüz kabaca **Learning / Project Team**'den **Public Portfolio /
-Open Source** çalışmalarına, ardından **Professional AI Engineering Team**'e ve
-**Products / Commercial Work**'e doğru ilerler. Bu, sabit bir şirket yol
-haritası değildir; Babintech fırsatlara, projelere ve ekibin gelişimine göre
-şekillenir.
-
-### Çalışma Şeklimiz
-
-Öğrenme · Merak · Kalite · Deneysellik · Yapıcı Teknik Eleştiri · Profesyonellik
-
-Sabit teknik rollere ayrılmayız. Research, model development, backend, testing,
-documentation, deployment ve MLOps sorumlulukları projeye ve mevcut kapasitemize
-göre değişebilir. Belirli aşamalarda bir kişi primary ownership üstlenirken
-diğer üyeler review veya support sağlayabilir. Sonraki projelerde sorumluluklar
-değişir ve edinilen bilgi ekip içinde paylaşılır.
-
-**Individual ownership, collective knowledge.**
-
-### Proje Yaşam Döngümüz
-
-- **Foundation:** Python, SQL, Git, Linux, algorithms ve testing gibi temel
-  engineering becerilerini korumak ve geliştirmek için yaptığımız küçük
-  çalışmalar.
-- **Experiment:** Yeni bir teknoloji, model, yöntem veya hipotezi kısa sürede
-  test ettiğimiz çalışmalar. Başarısız sonuçları da öğrenme sürecinin bir
-  parçası olarak görürüz.
-- **Project:** Uygun olduğu ölçüde documentation, reproducibility, testing,
-  architecture, experiments, evaluation, results ve limitations içeren
-  profesyonel çalışmalar.
-- **Product:** Gerçek bir kullanıcıya veya probleme yönelik; gerektiğinde
-  deployment, monitoring, scalability, security, cost, user feedback ve
-  commercial considerations içeren sistemler.
-
-### Prensiplerimiz
-
-- **Geliştirerek Öğrenme:** Öğrenmeyi çalışan örnekler üreterek destekleriz.
-- **Otomasyondan Önce Kavrama:** Otomatikleştirmeden önce problemi ve
-  kullandığımız araçları anlamaya çalışırız.
-- **Fikirlere Eleştirel Yaklaşım:** Fikirleri sorgularız, kişileri değil.
-- **Dokümantasyon:** Tekrar kullanılabilirlik ve ekip içi bilgi
-  aktarımı için önemli kararları ve sonuçları belgeleriz.
-- **Başarısızlıklar Veridir:** Başarısız denemeleri de öğrenme verisi olarak
-  görürüz.
-- **Gereksiz Karmaşıklıktan Kaçınma:** Gereksiz karmaşıklık yerine anlaşılır
-  ve sürdürülebilir çözümleri tercih ederiz.
-
-### Geliştirme Sürecinde AI
-
-LLM kullanımı yasak değildir; ancak önce problemi anlamaya, ardından AI çıktısını
-doğrulamaya çalışırız:
-**Düşün → Dene → Sor → Doğrula → Açıkla**
-
-AI yardımlı kod test edilmeli ve katkıyı yapan kişi tarafından
-açıklanabilmelidir.
-Anlamadığımız kodu merge etmeyiz. Bazı learning veya challenge çalışmalarını ise
-AI kullanmadan yürütebiliriz.
+We operate on two complementary tracks:
+- **Public Collective & Open Source:** Clean, documented, reproducible repositories and community builds.
+- **Internal R&D Lab:** Private experiments, shared engineering skillsets, and early-stage product prototypes promoted to public repositories once they meet our [Definition of Done](https://github.com/Babintech/.github/blob/main/DEFINITION_OF_DONE.md).
 
 ---
 
-### Çekirdek Ekip
+### Public Projects
+
+| Repository | Stack | Scope |
+|---|---|---|
+| [**ai-geri-donusum-siniflandirma**](https://github.com/Babintech/ai-geri-donusum-siniflandirma) | `Python` `TensorFlow/Keras` `MobileNetV2` `Streamlit` | 6-class recyclable waste image classifier (~93% accuracy) with transfer learning, fine-tuning, and a local Streamlit inference UI. |
+| [**.github**](https://github.com/Babintech/.github) | `Markdown` `GitHub Templates` | Shared organization standards, project lifecycle definitions, AI usage policy, and PR/Issue templates. |
+
+*Additional R&D prototypes (including adaptive learning systems and internal engineering skillsets) are developed privately and opened once verified.*
+
+---
+
+### How We Work
+
+**Individual ownership, collective knowledge.**
+
+We do not lock members into rigid job titles. Primary ownership for research, modeling, backend, testing, documentation, or deployment rotates by project while code review and technical critique remain shared.
+
+- **Lifecycle:** [Foundation → Experiment → Project → Product](https://github.com/Babintech/.github/blob/main/docs/PROJECT_LEVELS.md)
+- **Engineering Ethos:** Learn by building · Understand before automating · Critique ideas, never people · Treat failed experiments as data · Avoid unnecessary complexity.
+- **AI-Assisted Engineering:** We use AI tools pragmatically under [**Think → Attempt → Ask → Verify → Explain**](https://github.com/Babintech/.github/blob/main/AI_USAGE.md). We never merge code we cannot test, verify, and explain.
+
+---
+
+### Core Team
 
 <div align="center">
 
 <table>
   <tr>
-    <td align="center" width="200">
-      <img src="/assets/efe.jpg" width="120" height="120" style="border-radius: 50%;" alt="Efe Can Kara"/><br />
-      <b>Efe Can Kara</b><br />
-      <sub>Kurucu</sub>
+    <td align="center" width="220">
+      <a href="https://github.com/karsterr">
+        <img src="https://raw.githubusercontent.com/Babintech/.github/main/assets/efe.jpg" width="120" height="120" style="border-radius: 50%;" alt="Efe Can Kara"/><br />
+        <b>Efe Can Kara</b>
+      </a><br />
+      <sub>Co-Founder · AI/ML &amp; Linux Systems</sub><br />
+      <sub><a href="https://efecankara.dev">efecankara.dev</a></sub>
     </td>
-    <td align="center" width="200">
-      <img src="/assets/yigit.jpg" width="120" height="120" style="border-radius: 50%;" alt="Yiğit Altundağ"/><br />
-      <b>Yiğit Altundağ</b><br />
-      <sub>Kurucu</sub>
-    </td>
-    <td align="center" width="200">
-      <img src="/assets/mehmet.jpg" width="120" height="120" style="border-radius: 50%;" alt="Mehmet Yıldız"/><br />
-      <b>Mehmet Yıldız</b><br />
-      <sub>Kurucu</sub>
+    <td align="center" width="220">
+      <a href="https://github.com/mhmety">
+        <img src="https://raw.githubusercontent.com/Babintech/.github/main/assets/mehmet.jpg" width="120" height="120" style="border-radius: 50%;" alt="Mehmet Yıldız"/><br />
+        <b>Mehmet Yıldız</b>
+      </a><br />
+      <sub>Co-Founder · Python, Backend &amp; Data</sub>
     </td>
   </tr>
 </table>
+
+<sub>Co-founded together with <a href="https://github.com/ygtaltndg">Yiğit Altundağ</a> (currently on academic hiatus).</sub>
 
 </div>
 
 ---
 
-### Çalıştığımız / Keşfettiğimiz Alanlar
+### Focus Areas
 
-Şu anda üzerinde çalıştığımız ve keşfettiğimiz alanlar zaman içinde
-genişleyebilir:
+`Machine Learning` · `Deep Learning` · `Computer Vision` · `AI Engineering` · `Python Backend Systems` · `MLOps` · `Data Engineering` · `Model Evaluation`
 
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- AI Engineering
-- ML Backend Systems
-- MLOps
-- Data Engineering
-- Model Research & Evaluation
+### Governance & Standards
+
+- [Contributing Guide](https://github.com/Babintech/.github/blob/main/CONTRIBUTING.md)
+- [Project Levels](https://github.com/Babintech/.github/blob/main/docs/PROJECT_LEVELS.md)
+- [Definition of Done](https://github.com/Babintech/.github/blob/main/DEFINITION_OF_DONE.md)
+- [AI Usage Policy](https://github.com/Babintech/.github/blob/main/AI_USAGE.md)
+- [Code of Conduct](https://github.com/Babintech/.github/blob/main/CODE_OF_CONDUCT.md)
 
 ---
 
 <div align="center">
-
-<sub>© 2026 <b>Babintech</b>. Tüm hakları saklıdır.</sub>
-
+<sub>© 2026 <b>Babintech</b> · Independent AI &amp; Systems Engineering Collective</sub>
 </div>

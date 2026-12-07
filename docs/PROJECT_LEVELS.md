@@ -1,43 +1,38 @@
-# Proje Seviyeleri
+# Project Levels
 
-Her çalışma aşağıdaki seviyelerden biriyle sınıflandırılır. Seviye, teknik
-zorluğu değil, beklenen süreç ve olgunluk düzeyini ifade eder.
+Every piece of work at Babintech is classified into one of four maturity levels. Levels describe expected process rigor—not intellectual difficulty.
 
 ## Foundation
 
-Python, SQL, Git, Linux, algoritmalar veya testing gibi temel becerileri
-korumaya ve geliştirmeye yönelik küçük çalışmalar.
+Small, focused exercises to sharpen core engineering fundamentals (Python, SQL, Git, Linux, algorithms, testing).
 
-- Amaç ve öğrenme hedefi kısa biçimde yazılır.
-- Basit kullanım örneği veya sonuç paylaşılır.
-- Ağır mimari, deployment veya kapsamlı raporlama beklenmez.
+- State the learning goal concisely.
+- Share a working example or result.
+- No heavy architecture, deployment, or formal reporting expected.
 
 ## Experiment
 
-Bir teknoloji, yöntem, model veya hipotezi kısa sürede test eden çalışmalar.
+Time-boxed investigations testing a technology, model, method, or hypothesis.
 
-- Hipotez ve başarı ölçütü başlangıçta tanımlanır.
-- Deney kurulumu ve sonucu tekrarlanabilir olmalıdır.
-- Metrikler, gözlemler ve kısa bir sonuç değerlendirmesi paylaşılır.
-- Negatif sonuçlar da dokümante edilir.
+- Define the hypothesis and evaluation metric upfront.
+- Keep setup and runs reproducible.
+- Record metrics, observations, and a short conclusion.
+- Negative results are valuable data—document them too.
 
 ## Project
 
-Dokümantasyonu, testleri, deney sonuçları, mimari bilgisi ve reproducibility
-gereksinimleri bulunan profesyonel çalışmalar.
+Reproducible, portfolio-grade engineering work with clean documentation, tests, architecture notes, and verified results.
 
-- Kaliteli README, kurulum ve kullanım talimatları bulunur.
-- Test, mimari kararlar, metrikler ve bilinen sınırlamalar yazılır.
-- Code review ve AI-assisted kod doğrulaması zorunludur.
+- Clear README with reproducible setup and usage steps.
+- Automated tests, architecture decisions, honest metrics, and known limitations.
+- Code review and AI-assisted code verification required.
 
 ## Product
 
-Gerçek kullanıcı veya gerçek problem hedefleyen sistemler.
+Systems built for real users or operational problems.
 
-- Deployment ve işletim yaklaşımı tanımlanır.
-- Monitoring, security, cost ve scalability değerlendirilir.
-- Gerekiyorsa erişim kontrolü, veri gizliliği, SLA/SLO ve ticari gereksinimler
-  ayrıca ele alınır.
+- Defined deployment and operational workflow.
+- Monitoring, security, cost, and scalability evaluated.
+- Access control, data privacy, and reliability expectations addressed as needed.
 
-Bir çalışma zaman içinde seviye değiştirebilir. Seviye yükseldikçe eski
-gereksinimler korunur ve yeni gereksinimler eklenir.
+Work can graduate upward over time; each new level preserves the requirements of earlier levels.

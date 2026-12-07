@@ -1,27 +1,27 @@
-## Özet
+## Summary
 
-<!-- Problemi ve bu PR'ın ne yaptığını açıklayın. -->
+<!-- Explain the problem and what this pull request changes. -->
 
-## Proje seviyesi
+## Project level
 
 - [ ] Foundation
 - [ ] Experiment
 - [ ] Project
 - [ ] Product
 
-## Kontroller
+## Checklist
 
-- [ ] Uygun testleri çalıştırdım veya neden test gerekmediğini açıkladım.
-- [ ] Dokümantasyonu, README'yi ve kullanım örneklerini güncelledim.
-- [ ] Bilinen sınırlamaları ve takip işlerini belirttim.
-- [ ] Reproducibility gereksinimlerini karşıladım.
-- [ ] AI-assisted kodu anlıyor, doğruluyor ve açıklayabiliyorum.
-- [ ] En az bir ekip üyesinden review aldım veya gerekçesini belirttim.
+- [ ] Ran relevant tests (or explained why tests do not apply).
+- [ ] Updated README, docs, and usage examples.
+- [ ] Documented known limitations and follow-up items.
+- [ ] Verified setup and execution reproducibility.
+- [ ] Understand, verified, and can explain any AI-assisted code.
+- [ ] Requested review from at least one teammate (or noted reason if solo).
 
-## Testler ve sonuçlar
+## Tests & verification
 
-<!-- Çalıştırılan komutları ve önemli sonuçları yazın. -->
+<!-- Paste commands run and key results. -->
 
-## Bilinen sınırlamalar
+## Known limitations
 
-<!-- Varsa açıkça belirtin. -->
+<!-- List any caveats explicitly. -->

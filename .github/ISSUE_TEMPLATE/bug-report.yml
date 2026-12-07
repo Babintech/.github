@@ -1,5 +1,5 @@
 name: Bug report
-description: Beklenmeyen davranışı veya hatayı bildirin.
+description: Report unexpected behavior or a defect.
 title: "[Bug] "
 labels:
   - bug
@@ -7,18 +7,18 @@ body:
   - type: textarea
     id: description
     attributes:
-      label: Hata açıklaması
-      description: Beklenen ve gerçekleşen davranışı açıklayın.
+      label: Bug description
+      description: Describe the expected behavior and what actually happened.
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: Tekrarlama adımları
-      description: Gerekli ortam, komutlar ve örnek girdiler.
+      label: Reproduction steps
+      description: Required environment, commands, and sample inputs.
     validations:
       required: true
   - type: textarea
     id: context
     attributes:
-      label: Ortam ve ek bağlam
+      label: Environment & additional context

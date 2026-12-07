@@ -1,5 +1,5 @@
 name: Project proposal
-description: Profesyonel bir Project veya Product çalışması önerin.
+description: Propose a reproducible Project or Product initiative.
 title: "[Project] "
 labels:
   - proposal
@@ -7,26 +7,26 @@ body:
   - type: textarea
     id: problem
     attributes:
-      label: Problem ve hedef
-      description: Hangi problemi, kim için ve neden çözmek istiyoruz?
+      label: Problem & goal
+      description: What problem are we solving, for whom, and why?
     validations:
       required: true
   - type: textarea
     id: scope
     attributes:
-      label: Kapsam ve başarı ölçütü
-      description: Dahil olanlar, olmayanlar ve ölçülebilir başarı ölçütleri.
+      label: Scope & success criteria
+      description: What is in scope, out of scope, and how success will be measured.
     validations:
       required: true
   - type: textarea
     id: risks
     attributes:
-      label: Riskler ve bilinmeyenler
-      description: Teknik, veri, güvenlik veya operasyonel riskler.
-  - type: textarea
+      label: Risks & unknowns
+      description: Technical, data, security, or operational risks.
+  - type: input
     id: level
     attributes:
-      label: Önerilen seviye
+      label: Proposed level
       value: Project
     validations:
       required: true

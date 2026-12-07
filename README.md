@@ -1,17 +1,13 @@
-# Babintech — Organizasyon Rehberi
+# Babintech — Organization Guide
 
-Babintech, üç kurucu tarafından yürütülen bağımsız bir AI engineering
-ekibidir. Bu repository, organizasyon profilinin yanı sıra ekip çalışma
-prensiplerini ve ortak GitHub süreçlerini barındırır.
+Babintech is an independent AI and systems engineering collective. This repository hosts the GitHub organization profile along with our shared engineering standards, policies, and issue/PR templates.
 
-## Nereden başlamalı?
+## Start Here
 
-- [Katkı rehberi](./CONTRIBUTING.md)
-- [Proje seviyeleri](./docs/PROJECT_LEVELS.md)
-- [Tamamlanmış iş standardı](./DEFINITION_OF_DONE.md)
-- [AI kullanım rehberi](./AI_USAGE.md)
-- [Davranış kuralları](./CODE_OF_CONDUCT.md)
+- [Contributing Guide](./CONTRIBUTING.md)
+- [Project Levels](./docs/PROJECT_LEVELS.md)
+- [Definition of Done](./DEFINITION_OF_DONE.md)
+- [AI Usage Policy](./AI_USAGE.md)
+- [Code of Conduct](./CODE_OF_CONDUCT.md)
 
-Proje kodları bu repository'de tutulmaz. Her proje kendi repository'sinde
-geliştirilir ve burada tanımlanan ortak standartlardan, ihtiyaca göre
-ölçeklenerek yararlanır.
+Project source code is not stored in this repository. Each project lives in its own repository and adopts these shared standards proportionally to its maturity level.

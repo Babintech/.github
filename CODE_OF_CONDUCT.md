@@ -1,16 +1,13 @@
-# Davranış Kuralları
+# Code of Conduct
 
-Babintech'te öğrenmeyi, merakı, kaliteyi, deneyi, yapıcı teknik
-eleştiriyi, profesyonelliği, sürecin keyfini ve bilgi paylaşımını destekleriz.
+At Babintech we foster learning, curiosity, quality, experimentation, constructive technical critique, professionalism, and open knowledge sharing.
 
-## Beklentilerimiz
+## Expectations
 
-- Farklı görüşlere saygılı ve açık davranırız.
-- Teknik eleştiriyi kişiye değil probleme, varsayıma ve kanıta yöneltiriz.
-- Bilmediğimizi söylemekten ve yardım istemekten çekinmeyiz.
-- Katkıları yalnızca kod miktarıyla değerlendirmeyiz.
-- Kararları mümkün olduğunca görünür ve açıklanabilir tutarız.
+- Treat diverse viewpoints with respect and openness.
+- Direct technical critique at problems, assumptions, and evidence—never at people.
+- Be comfortable saying "I don't know" and asking for help.
+- Value contributions beyond raw lines of code.
+- Keep decisions visible, reasoned, and explainable.
 
-Taciz, ayrımcılık, kişisel saldırı, kasıtlı dışlama ve profesyonel olmayan
-iletişim kabul edilmez. Sorun yaşayan ekip üyeleri kuruculardan herhangi
-birine doğrudan ulaşabilir.
+Harassment, discrimination, personal attacks, deliberate exclusion, or unprofessional behavior are not tolerated. Anyone experiencing an issue can reach out directly to any co-founder.

@@ -1,44 +1,34 @@
-# Katkı Rehberi
+# Contributing Guide
 
-Babintech'te katkı yalnızca kod yazmak değildir. Research, mimari,
-geliştirme, test, deployment, dokümantasyon, proje yönetimi ve iletişim de
-katkıdır.
+At Babintech, contribution goes beyond writing code: research, architecture, implementation, testing, deployment, documentation, and thoughtful review all count.
 
-## Çalışma akışı
+## Workflow
 
-1. Çalışmanın amacını bir issue veya kısa proje notu ile netleştirin.
-2. Çalışmayı Foundation, Experiment, Project veya Product seviyelerinden biri
-   olarak sınıflandırın.
-3. Değişikliği ayrı bir branch üzerinde geliştirin.
-4. Açıklayıcı ve küçük commit'ler oluşturun.
-5. Pull request açın ve ilgili kontrolleri tamamlayın.
-6. En az bir ekip üyesinden yapıcı code review alın.
-7. Geri bildirimleri yanıtlayıp değişikliği doğruladıktan sonra merge edin.
+1. Clarify the objective via an issue or short project note.
+2. Classify the work under one of our four levels: **Foundation**, **Experiment**, **Project**, or **Product**.
+3. Develop changes on a dedicated branch.
+4. Make small, descriptive commits.
+5. Open a pull request and complete relevant checks.
+6. Request constructive code review from at least one teammate.
+7. Address feedback, verify results, and merge.
 
-Küçük öğrenme çalışmaları için issue veya pull request süreci gerektiği kadar
-hafif tutulabilir. Seçilen süreç, çalışmanın seviyesine uygun olmalıdır.
+Small learning or foundation exercises can keep process lightweight—match ceremony to the project level.
 
-## Pull request beklentileri
+## Pull Request Expectations
 
-Pull request açarken:
+When opening a pull request:
 
-- Problemi ve yapılan değişikliği açıkça açıklayın.
-- Çalıştırılan testleri veya neden test gerekmediğini belirtin.
-- README ve ilgili dokümantasyonu güncelleyin.
-- Kurulum ve kullanım adımlarının tekrarlanabilir olduğunu doğrulayın.
-- Bilinen sınırlamaları ve takip işlerini yazın.
-- AI-assisted kod kullandıysanız [AI kullanım rehberindeki](./AI_USAGE.md)
-  doğrulama sorumluluklarını yerine getirin.
+- Clearly state the problem and what changed.
+- List the tests run (or explain why tests do not apply).
+- Update README and relevant documentation.
+- Verify setup and usage instructions are reproducible.
+- Document known limitations and follow-up items.
+- If AI tools assisted significantly, follow the verification rules in [AI_USAGE.md](./AI_USAGE.md).
 
-Tamamlanmış iş için [Definition of Done](./DEFINITION_OF_DONE.md) listesini
-kullanın. Liste, proje seviyesine göre ölçeklenmelidir.
+Use [DEFINITION_OF_DONE.md](./DEFINITION_OF_DONE.md) scaled to the work's maturity level.
 
-## Sorumluluklar
+## Ownership
 
-Ekip üyeleri sabit teknik rollere ayrılmaz. Bir projede primary owner veya
-reviewer olmak, kalıcı bir teknik unvan değil, o aşamaya ait sorumluluktur.
-Primary owner, önemli kararları ve kazanılan bilgiyi ekip ile paylaşır.
+Team members are not confined to permanent titles. Being primary owner or reviewer is a per-phase responsibility, not a fixed label. The primary owner shares key decisions and takeaways back with the team.
 
-Teknik tartışmalarda kişileri değil varsayımları, kanıtları ve sonuçları
-eleştirin. Ayrıntılı davranış beklentileri için
-[CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) dosyasına bakın.
+Critique assumptions, evidence, and results—not individuals. See [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) for community expectations.

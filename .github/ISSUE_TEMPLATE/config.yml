@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Organizasyon rehberi
-    url: https://github.com/KAYA-Intelligence/.github
-    about: Ortak süreçler ve proje standartları için repository rehberine bakın.
+  - name: Organization Guide
+    url: https://github.com/Babintech/.github
+    about: See our shared engineering standards, project levels, and workflows.
